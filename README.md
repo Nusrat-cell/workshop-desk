@@ -14,8 +14,8 @@ The data in `data/` is made up.
 - `wsd/onboarding.py` keeps a kickoff checklist per customer (admin named, users loaded, first assistant built, data rules agreed, admin trained, workshop held, follow up) and says what is next and what is behind.
 - `docs/workshop_plan.md` is a 90 minute workshop plan with the reason for each block, and `docs/guide_example.md` is one user guide written the way I think they should be: five steps, one sentence about data, one about what to do when it fails.
 
-## What worked and what did not
+## Choices and limits
 
-My first version counted every step where someone asked for help as a failure. Almost every step then looked broken. Counting help as half a failure gave a list I would actually act on: in the sample data only step three, adding your own documents, comes out, and the notes next to it show the real question (does this send our files out of the house?), which is a worry and not a button problem.
+Giving up counts as a full failure and needing help as half. If every request for help counted as a failure, almost every step in a first workshop would look broken and the list would be useless. In the sample data only step three, adding your own documents, comes out, and the notes next to it show the real question (does this send our files out of the house?), which is a worry and not a button problem.
 
-What it cannot do: it does not know why someone gave up. The note field is the most useful column and the one people skip.
+What it cannot do: it does not know why someone gave up. The note field is the most useful column and the one people skip. The data is made up, so the limits (30% stuck, three repeat tickets, four hours to answer) are starting points to set from real workshops.
