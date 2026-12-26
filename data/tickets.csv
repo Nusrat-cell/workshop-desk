@@ -1,0 +1,9 @@
+id,customer,opened,first_answer,root_cause,has_guide
+t1,Kommune A,2026-12-14T09:10,2026-12-14T10:00,cannot find uploaded document,no
+t2,Kommune B,2026-12-15T13:00,2026-12-15T13:40,cannot find uploaded document,no
+t3,Gymnasium C,2026-12-16T08:30,2026-12-16T15:30,cannot find uploaded document,no
+t4,Kommune A,2026-12-17T10:00,2026-12-17T10:20,assistant ignores instruction,yes
+t5,Kommune B,2026-12-18T11:00,2026-12-18T11:30,assistant ignores instruction,yes
+t6,Region D,2026-12-19T09:00,2026-12-19T09:50,assistant ignores instruction,yes
+t7,Kommune A,2026-12-22T14:00,2026-12-22T14:30,user cannot log in,yes
+t8,Gymnasium C,2026-12-23T08:00,,user cannot log in,yes

@@ -1,0 +1,17 @@
+person,step_no,step,result,note
+p1,1,log in,alone,
+p2,1,log in,alone,
+p3,1,log in,helped,
+p4,1,log in,alone,
+p1,2,pick a template,alone,
+p2,2,pick a template,alone,
+p3,2,pick a template,alone,
+p4,2,pick a template,helped,
+p1,3,add your own documents,helped,which folder is mine
+p2,3,add your own documents,gave_up,does this send our files out of the house
+p3,3,add your own documents,helped,
+p4,3,add your own documents,gave_up,
+p1,4,write the instruction,alone,
+p2,4,write the instruction,helped,what is an instruction
+p3,4,write the instruction,alone,
+p4,4,write the instruction,alone,
